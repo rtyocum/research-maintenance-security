@@ -1,0 +1,542 @@
+Repo,Source,opened,closed,url,title
+curl,GH,2026-04-29,2026-05-01,https://github.com/curl/curl/issues/21466,segmentation fault with threaded resolver
+curl,GH,2026-05-04,2026-05-04,https://github.com/curl/curl/issues/21495,"""--no-styled-output"" is undocumented"
+curl,GH,2026-05-04,2026-05-04,https://github.com/curl/curl/issues/21487,Regression for CURLOPT_DNS_CACHE_TIMEOUT
+curl,GH,2026-04-27,2026-05-01,https://github.com/curl/curl/issues/21463,HTTP/3 QPACK encoder stream not sent under concurrent load
+curl,GH,2026-03-11,2026-04-14,https://github.com/curl/curl/issues/20897,Curl 8.19 Fails With SSL Error on Win 10
+curl,GH,2026-04-27,2026-04-27,https://github.com/curl/curl/issues/21458,"CMake: wcurl is always installed, even if no curl executable is built"
+curl,GH,2026-04-21,2026-04-23,https://github.com/curl/curl/issues/21396,Regression (8.15 -> 8.17): CURLMOPT_MAX_HOST_CONNECTIONS causes PENDING handle timeouts under sustained HTTPS   load
+curl,GH,2026-04-19,2026-04-19,https://github.com/curl/curl/issues/21372,`curl_ws_send()` leaves `*sent` unchanged on one blocking raw-send path
+curl,GH,2026-03-29,2026-04-13,https://github.com/curl/curl/issues/21146,Mixed proxy and destination ip versions don't connect
+curl,GH,2026-04-19,2026-04-19,https://github.com/curl/curl/issues/21371,`encoder_base64_size()` overflows for very large `datasize` values
+curl,GH,2026-04-19,2026-04-19,https://github.com/curl/curl/issues/21370,`curl_easy_ssls_import()` should reject `sdata == NULL` when `sdata_len > 0`
+curl,GH,2026-04-19,2026-04-19,https://github.com/curl/curl/issues/21369,`curl_easy_ssls_import()` trusts `shmac_len` without protecting against undersized backing storage
+curl,GH,2026-04-19,2026-04-19,https://github.com/curl/curl/issues/21368,`populate_fds()` should not write past the fixed `fds[4]` array in DEBUGBUILD
+curl,GH,2026-04-19,2026-04-19,https://github.com/curl/curl/issues/21367,`client_cert()` should guard `SSL_get_privatekey()` before calling `EVP_PKEY_id()`
+curl,GH,2026-04-19,2026-04-19,https://github.com/curl/curl/issues/21366,`client_cert()` should guard `X509_get_pubkey()` before calling `EVP_PKEY_copy_parameters()`
+curl,GH,2026-04-15,2026-04-17,https://github.com/curl/curl/issues/21327,CURLMOPT_MAX_TOTAL_CONNECTIONS not being honored
+curl,GH,2026-04-15,2026-04-17,https://github.com/curl/curl/issues/21325,http2: push scheme validation still asymmetric after 2e8c922a — SSL connection accepts non-HTTP schemes
+curl,GH,2026-04-16,2026-04-17,https://github.com/curl/curl/issues/21340,"PROXY protocol sets TCP4/TCP6 protocol based on actual connection, not --haproxy-clientip"
+curl,GH,2026-04-14,2026-04-14,https://github.com/curl/curl/issues/21307,Connection Reuse Regression with Negotiate Auth (CVE-2026-1965)
+curl,GH,2026-01-20,2026-04-14,https://github.com/curl/curl/issues/20377,Current API insufficient to deal with idle connection close/errors on kqueue
+curl,GH,2026-03-18,2026-04-14,https://github.com/curl/curl/issues/20986,HTTPS call through HTTP proxy fails since updating to 8.19.0
+curl,GH,2026-04-08,2026-04-13,https://github.com/curl/curl/issues/21270,schannel Timeout Breaks CAC Authentication
+curl,GH,2026-04-07,2026-04-13,https://github.com/curl/curl/issues/21260,core dump in vtls;   wss threadsafe Largefile Debug edition 8.18.0-DEV
+curl,GH,2026-02-17,2026-04-13,https://github.com/curl/curl/issues/20610,Add header type information to the headers callback
+curl,GH,2026-03-26,2026-04-13,https://github.com/curl/curl/issues/21100,remote CI jobs instead of checksrc rules
+curl,GH,2026-01-23,2026-04-11,https://github.com/curl/curl/issues/20411,curl hangs with internal error removing splay node
+curl,GH,2026-04-09,2026-04-11,https://github.com/curl/curl/issues/21274,`CURLINFO_PROXYAUTH_AVAIL` is 0 after resetting user name and password
+curl,GH,2026-02-24,2026-04-10,https://github.com/curl/curl/issues/20715,--follow doesn't respect 303 method change unless --data also present
+curl,GH,2026-04-09,2026-04-10,https://github.com/curl/curl/issues/21278,Curl 8.16.0 failing randomly for SCEP Enrollment when using with authenticated proxy
+curl,GH,2026-04-06,2026-04-08,https://github.com/curl/curl/issues/21236,pipe2 support incorrectly flagged on Darwin for iOS Simulator
+curl,GH,2026-02-07,2026-04-06,https://github.com/curl/curl/issues/20538,pinnedpubkey does not support root cert
+curl,GH,2026-04-05,2026-04-05,https://github.com/curl/curl/issues/21224,Undefined behavior in curl_share_setopt() UNSHARE path: bit shift before validation
+curl,GH,2026-03-27,2026-04-05,https://github.com/curl/curl/issues/21117,Windows 11 with _WINSOCKAPI_ defined gives errors in curl.h
+curl,GH,2026-02-22,2026-04-03,https://github.com/curl/curl/issues/20669,Broken auto retry on parallel mode
+curl,GH,2026-04-02,2026-04-03,https://github.com/curl/curl/issues/21208,curl 8.19 is broken with custom cmake OpenSSL config module
+curl,GH,2026-01-24,2026-02-02,https://github.com/curl/curl/issues/20419,cmake: set_target_properties on alias target
+curl,GH,2026-03-31,2026-04-01,https://github.com/curl/curl/issues/21183,"Alt-Svc Cache: Persistent, Unbounded Memory Accumulation"
+curl,GH,2026-03-29,2026-03-30,https://github.com/curl/curl/issues/21145,SSL certificate problem. Unable to get local issuer certificate.
+curl,GH,2024-09-13,2024-09-15,https://github.com/curl/curl/issues/14903,Xonotic hangs while downloading map data using curl 8.10
+curl,GH,2026-03-29,2026-03-30,https://github.com/curl/curl/issues/21149,Two more allocator mismatches in the curl tool (same class as b71973c115)
+curl,GH,2026-03-30,2026-03-30,https://github.com/curl/curl/issues/21156,Test 2502 flaky when running in parallel
+curl,GH,2026-03-27,2026-03-28,https://github.com/curl/curl/issues/21115,Assertion failure in tool_cb_wrt.c (fname && *fname) due to empty filename from malformed globbing URL
+curl,GH,2026-03-20,2026-03-25,https://github.com/curl/curl/issues/21035,test 2050 torture fail on windows/schannel
+curl,GH,2026-03-24,2026-03-24,https://github.com/curl/curl/issues/21089,Timeout (28) reports as SSL verification failure when using --insecure
+curl,GH,2026-03-21,2026-03-24,https://github.com/curl/curl/issues/21052,curl_version_info age documentation is misleading
+curl,GH,2026-02-13,2026-03-21,https://github.com/curl/curl/issues/20590,"ossl_get_channel_binding fails with ML-DSA certificates with ""Could not find digest algorithm UNDEF (NID 0)"""
+curl,GH,2025-12-28,2026-03-11,https://github.com/curl/curl/issues/20105,Requests start failing after long running connections on 8.17 release
+curl,GH,2026-03-20,2026-03-20,https://github.com/curl/curl/issues/21030,Add ADnull to DNS-over-HTTPS wiki
+curl,GH,2026-03-20,2026-03-20,https://github.com/curl/curl/issues/21021,some broken appveyor builds
+curl,GH,2026-03-13,2026-03-14,https://github.com/curl/curl/issues/20922,curl manpage:
+curl,GH,2026-03-15,2026-03-18,https://github.com/curl/curl/issues/20924,[Regression] 8.19.0 fails to build with gcc-4.2 due to pragmas inside functions
+curl,GH,2026-01-29,2026-03-17,https://github.com/curl/curl/issues/20471,CURLOPT_OPENSOCKETFUNCTION ignored for some socket opens
+curl,GH,2026-03-15,2026-03-16,https://github.com/curl/curl/issues/20927,ldap: cannot setup connect via cleartext ldap since 8.18.0 (Windows)
+curl,GH,2026-03-11,2026-03-12,https://github.com/curl/curl/issues/20889,build: regression LibreSSL native crypto lib with ngtcp2 1.15.0+
+curl,GH,2026-03-11,2026-03-12,https://github.com/curl/curl/issues/20892,8.19.0 breaks compilation with ancient GCC (eg GCC 4.2)
+curl,GH,2026-02-20,2026-03-06,https://github.com/curl/curl/issues/20655,Using --insecure and --ech hard together breaks
+curl,GH,2026-03-04,2026-03-07,https://github.com/curl/curl/issues/20816,HTTP3 support with Openssl 3.6.1 and ngtcp2
+curl,GH,2026-03-04,2026-03-06,https://github.com/curl/curl/issues/20815,Infinite loop in mqtt
+curl,GH,2024-11-23,2024-12-03,https://github.com/curl/curl/issues/15628,localhost. resolution is broken 
+curl,GH,2026-02-26,2026-03-03,https://github.com/curl/curl/issues/20729,"CMake Error using lib/cmake/CURL/CURLConfig.cmake when statically linked with nghttp2, libssh2"
+openssl,GH,2026-04-28,2026-05-03,https://github.com/openssl/openssl/issues/31006,OfferedPsks.identities lower-bound inconsistency
+openssl,GH,2026-04-23,2026-05-03,https://github.com/openssl/openssl/issues/30950,SLH-DSA stack nonce leak due to inverted cleanse condition in slh_dsa_sign()
+openssl,GH,2026-04-29,2026-04-30,https://github.com/openssl/openssl/issues/31036,openssl ca with corrupted serial file returns wrong error message
+openssl,GH,2026-04-28,2026-04-30,https://github.com/openssl/openssl/issues/31012,HRR Group Check Failure Uses `handshake_failure` Instead of `illegal_parameter`
+openssl,GH,2026-03-16,2026-04-27,https://github.com/openssl/openssl/issues/30440,Memory leak in `port_make_channel()` in `openssl/ssl/quic/quic_port.c`
+openssl,GH,2026-04-16,2026-04-22,https://github.com/openssl/openssl/issues/30868,OpenSSL’s Handling of HelloRetryRequest with an Empty Cookie Is Non-Compliant with RFC 8446: The Handshake Is Not Terminated Immediately
+openssl,GH,2026-04-21,2026-04-21,https://github.com/openssl/openssl/issues/30920,openssl rsa is omitting leading 00 byte from the modulus in 4.0.0
+openssl,GH,2026-04-16,2026-04-17,https://github.com/openssl/openssl/issues/30870,Crash in openssl 3.5 during TLS handshake
+openssl,GH,2026-04-12,2026-04-13,https://github.com/openssl/openssl/issues/30786,NULL dereference when using ML-DSA certificate with SSL_use_cert_and_key.
+openssl,GH,2026-04-12,2026-04-13,https://github.com/openssl/openssl/issues/30784,"OpenSSL 4.0.0: Add extern ""C"" {...} in openssl/ech.h"
+openssl,GH,2024-02-19,2024-02-20,https://github.com/openssl/openssl/issues/23634,"AEAD parameters appear to be broken, at least for CMS PWRI"
+openssl,GH,2026-03-16,2026-04-03,https://github.com/openssl/openssl/issues/30435,Memory leak in `X509_policy_check()` in `openssl/crypto/x509/pcy_tree.c`
+openssl,GH,2026-04-02,2026-04-02,https://github.com/openssl/openssl/issues/30666,curl and cmake failure with compiled OpenSSL
+openssl,GH,2026-03-11,2026-03-30,https://github.com/openssl/openssl/issues/30367,[Bug] Memory leak in get_str_from_file on read error/empty file (apps/lib/apps.c)
+openssl,GH,2026-03-11,2026-03-29,https://github.com/openssl/openssl/issues/30366,[Bug] Memory leak in `crls_http_cb` due to improper stack freeing (`sk_X509_CRL_free`) in error path (apps/lib/apps.c)
+openssl,GH,2026-03-08,2026-03-29,https://github.com/openssl/openssl/issues/30309,Memory leak in `app_provider_load()` in `openssl/apps/lib/app_provider.c`
+openssl,GH,2026-03-04,2026-03-27,https://github.com/openssl/openssl/issues/30262,Curl with client certificate in expect script intermittently echoes PEM pass phrase
+openssl,GH,2026-03-25,2026-03-26,https://github.com/openssl/openssl/issues/30568,QUIC tests failing on NonStop for 4.0.0-beta1
+openssl,GH,2026-03-11,2026-03-24,https://github.com/openssl/openssl/issues/30377,Memory leak in `setup_verification_ctx()` in `openssl/apps/cmp.c`
+openssl,GH,2026-03-16,2026-03-21,https://github.com/openssl/openssl/issues/30442,Memory leak in `dtls1_buffer_message()` in `openssl/ssl/statem/statem_dtls.c`
+openssl,GH,2026-03-15,2026-03-20,https://github.com/openssl/openssl/issues/30424,`i2r_OSSL_DAY_TIME()` checks `minute` but dereferences optional `second`
+openssl,GH,2026-03-11,2026-03-20,https://github.com/openssl/openssl/issues/30361,4.0.0-alpha1 build fails for Windows arm64ec (Visual Studio)
+openssl,GH,2026-01-09,2026-03-20,https://github.com/openssl/openssl/issues/29591,Sensitive key material not consistently zeroized on free (incl. FIPS provider)
+openssl,GH,2026-03-11,2026-03-13,https://github.com/openssl/openssl/issues/30378,Memory leak in `EVP_PKEY_derive_SKEY()` in `openssl/crypto/evp/exchange.c`
+openssl,GH,2026-03-08,2026-03-10,https://github.com/openssl/openssl/issues/30308,Memory leak in `app_passwd()` in `openssl/apps/lib/apps.c`
+openssl,GH,2026-02-14,2026-03-09,https://github.com/openssl/openssl/issues/30010,d2i_PublicKey alway return null
+openssl,GH,2026-03-09,2026-03-09,https://github.com/openssl/openssl/issues/30326,Build issue with 3.0.19 on Solaris SPARCv9
+openssl,GH,2026-02-19,2026-03-04,https://github.com/openssl/openssl/issues/30095,container for X509 constification prs
+openssl,GH,2026-02-03,2026-02-26,https://github.com/openssl/openssl/issues/29931,The test-runs folder is not deleted after a build
+openssl,GH,2026-02-23,2026-02-25,https://github.com/openssl/openssl/issues/30135,warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+openssl,GH,2026-02-20,2026-02-25,https://github.com/openssl/openssl/issues/30109,TLS 1.3 Key agreement group tuples flattened when used via `DEFAULT` keyword.
+openssl,GH,2026-02-19,2026-02-24,https://github.com/openssl/openssl/issues/30093,20 bytes leaked in ossl_rcu_lock_new on FreeBSD
+openssl,GH,2026-02-22,2026-02-24,https://github.com/openssl/openssl/issues/30132,Bypass GitHub ridiculously low limitation of PR's attached to issues by reviewing all PR's in Spreadsheet
+openssl,GH,2026-02-15,2026-02-20,https://github.com/openssl/openssl/issues/30015,"in windows 11 , for genpkey if there is a space in output path ,Error:  Extra unknown options aes256"
+openssl,GH,2026-02-20,2026-02-20,https://github.com/openssl/openssl/issues/30107,Fix broken slh_dsa tests on s390x
+openssl,GH,2026-02-13,2026-02-19,https://github.com/openssl/openssl/issues/30006,FIPS deferred self tests susceptible to tsan errors
+openssl,GH,2026-02-16,2026-02-19,https://github.com/openssl/openssl/issues/30023,"SSKDF fails with invalid key length since commit 40240719507cfc09870f0faa28cc6e70084d3ee7 ""Switch FIPS self tests to deferred execution"""
+openssl,GH,2026-01-23,2026-02-18,https://github.com/openssl/openssl/issues/29742,SSL_sendfile() has issues with BIO_should_retry() raising and clearing
+openssl,GH,2026-02-03,2026-02-12,https://github.com/openssl/openssl/issues/29935,3.6.1 Compile error with mingw 11.2.0 but OK with mingw 7.2
+openssl,GH,2024-08-29,2024-08-29,https://github.com/openssl/openssl/issues/25313,Build failed with error (openssl-3.0.14)
+openssl,GH,2026-02-01,2026-02-01,https://github.com/openssl/openssl/issues/29880,virus files in your liceze
+openssl,GH,2026-01-29,2026-02-01,https://github.com/openssl/openssl/issues/29856,Mingw openssl 3.6.1 compiler error
+openssl,GH,2026-01-30,2026-01-30,https://github.com/openssl/openssl/issues/29873,nmake test fails: 70-test_quic_multistream.t
+openssl,GH,2026-01-24,2026-01-24,https://github.com/openssl/openssl/issues/29751,ts -verify : RSA_padding_check_PKCS1_type_1:invalid padding
+openssl,GH,2026-01-23,2026-01-23,https://github.com/openssl/openssl/issues/29726,OSSL_CIPHER_PARAM_PADDING doesn't give 0 or 1 like documentation says it should
+openssl,GH,2026-01-20,2026-01-20,https://github.com/openssl/openssl/issues/29694,X509_check_ip always fails?
+openssl,GH,2026-01-10,2026-01-16,https://github.com/openssl/openssl/issues/29594,`make check-format` fails
+openssl,GH,2026-01-12,2026-01-16,https://github.com/openssl/openssl/issues/29607,Potential Null Pointer Dereference vulnerability in crypto/ui/ui_util.c
+openssl,GH,2026-01-13,2026-01-14,https://github.com/openssl/openssl/issues/29624,iteration order with X509_OBJECT changed in OpenSSL 4.0dev
+openssl,GH,2026-01-01,2026-01-12,https://github.com/openssl/openssl/issues/29530,QUIC listener fails with SSL_POLL_EVENT_EL after SSL_poll
+openssl,GH,2025-09-02,2025-09-03,https://github.com/openssl/openssl/issues/28427,OpenSSL server doesn't support TLS 1.2 client offering only X25519 group
+openssl,GH,2025-09-26,2025-12-06,https://github.com/openssl/openssl/issues/28669,NULL rwlock dereference in CRYPTO_secure_used when secure heap is not initialized
+openssl,GH,2025-12-02,2025-12-02,https://github.com/openssl/openssl/issues/29281,Specifying  -tls1_3 on MacOS openssl s_client fails to connect
+openssl,GH,2025-10-16,2025-12-01,https://github.com/openssl/openssl/issues/28928,openssl x509 -checkend should not return 0 for expiring certificates
+openssl,GH,2025-10-23,2025-11-28,https://github.com/openssl/openssl/issues/28989,Regression: OpenSSL 3.6 sends malformed status_request extensions with empty OCSP responses
+openssl,GH,2025-11-14,2025-11-17,https://github.com/openssl/openssl/issues/29147,i2d/d2i_CMS_SignerInfo missing
+openssl,GH,2025-10-21,2025-11-10,https://github.com/openssl/openssl/issues/28963,QUIC OpenSSL 3.5 SSL_CTX_sess_set_new_cb() callback not called
+openssl,GH,2025-10-11,2025-11-06,https://github.com/openssl/openssl/issues/28869,sctp: bound notification memcpy and check length
+openssl,GH,2025-11-05,2025-11-06,https://github.com/openssl/openssl/issues/29076,Conflict between thread resources and OSSL_LIB_CTX release
+openssl,GH,2025-10-28,2025-11-05,https://github.com/openssl/openssl/issues/29023,Breakages introduced on Master post 3.6 for NonStop
+nginx,GH,2026-01-24,2026-02-11,https://github.com/nginx/nginx/issues/1101,"HTTP/2 upstream + proxy_cache causes ""unknown stream"" error"
+nginx,GH,2026-04-15,2026-05-01,https://github.com/nginx/nginx/issues/1278,Build error: can not detect sig_atomic_t size nginx-1.30.0
+nginx,GH,2026-03-02,2026-04-28,https://github.com/nginx/nginx/issues/1164,Proxy WebSocket Service Issue
+nginx,GH,2025-09-08,2026-04-21,https://github.com/nginx/nginx/issues/884,HTTP 103 - Early Hints not sent
+nginx,GH,2026-01-15,2026-04-20,https://github.com/nginx/nginx/issues/1079,nginx 1.29.4 crashes at startup when built with Zig: NULL passed to ngx_pstrdup in ngx_init_cycle
+nginx,GH,2024-11-26,2026-04-20,https://github.com/nginx/nginx/issues/358,Incorrect server block selection in case of conflicting protocols
+nginx,GH,2025-12-17,2026-04-17,https://github.com/nginx/nginx/issues/1043,Bug: RFC 9114 violation
+nginx,GH,2025-11-02,2026-04-16,https://github.com/nginx/nginx/issues/961,client side TLSv1.3 decryption failed or bad record MAC errors are being incorrectly logged as crit instead of info
+nginx,GH,2026-01-12,2026-04-14,https://github.com/nginx/nginx/issues/1069,kill -USR1 after changes of access_log and error_log
+nginx,GH,2026-03-02,2026-04-10,https://github.com/nginx/nginx/issues/1166,SSL shutdown core
+nginx,GH,2026-03-28,2026-03-28,https://github.com/nginx/nginx/issues/1228,502 Bad Gateway error after upgrading to 1.29.7
+nginx,GH,2025-09-06,2026-04-03,https://github.com/nginx/nginx/issues/879,using try_files breaks the variable PATH_INFO
+nginx,GH,2026-03-29,2026-03-31,https://github.com/nginx/nginx/issues/1231,"compile errrors, with latest master warnings threaded as errors"
+nginx,GH,2025-08-02,2026-03-23,https://github.com/nginx/nginx/issues/817,Websites stop working with enabled mTLS and HTTP3
+nginx,GH,2026-02-04,2026-03-04,https://github.com/nginx/nginx/issues/1115,HTTP/2 proxy leaks upstream trailers into response body (Content-Length: 0 appended)
+nginx,GH,2025-05-08,2026-02-27,https://github.com/nginx/nginx/issues/681,Problem with same named headers separated by hyphen and underscore
+nginx,GH,2025-08-21,2026-02-27,https://github.com/nginx/nginx/issues/862,rewrite ... last; in an auth_request sub-request fail
+nginx,GH,2025-09-09,2026-02-27,https://github.com/nginx/nginx/issues/885,fastcgi with separate containers doesn't work with default config template
+nginx,GH,2026-02-25,2026-02-26,https://github.com/nginx/nginx/issues/1157,upstream host incorrect
+nginx,GH,2025-09-05,2026-02-26,https://github.com/nginx/nginx/issues/877,Infinite SSI recursion on missing include crashes Nginx
+nginx,GH,2025-12-17,2026-02-12,https://github.com/nginx/nginx/issues/1042,Cookies are parsed incorrectly when comma is used as separator
+nginx,GH,2026-01-07,2026-01-09,https://github.com/nginx/nginx/issues/1066,Nginx does not multiplex HTTP/2 (h2c) upstream connections – every request uses a new connection (stream id always 1)
+nginx,GH,2026-01-26,2026-02-05,https://github.com/nginx/nginx/issues/1103,nginx v1.28 log rotate not create new log files
+nginx,GH,2025-12-23,2026-02-04,https://github.com/nginx/nginx/issues/1053,"In some cases, `ngx_http_grpc_ctx_t` may contain a dangling pointer reference to `ngx_http_grpc_conn_t*`, leading to Nginx crash."
+nginx,GH,2025-11-19,2026-01-21,https://github.com/nginx/nginx/issues/988,"multirange request returns 206 and more bytes than full file, instead of 200"
+nginx,GH,2024-12-20,2026-02-03,https://github.com/nginx/nginx/issues/402,HTTP/3 Request Caching Affects Other Subdomains
+nginx,GH,2026-01-11,2026-02-03,https://github.com/nginx/nginx/issues/1067,not able to request certificate
+nginx,GH,2025-11-06,2026-01-14,https://github.com/nginx/nginx/issues/965,accept4() failed (22：Invaild argument）in error.log 
+nginx,GH,2025-08-29,2026-01-30,https://github.com/nginx/nginx/issues/872,ngx_stream_access_module has no effect when there are multiple server blocks on the same port with different server_name
+nginx,GH,2026-01-07,2026-01-24,https://github.com/nginx/nginx/issues/1065,"When slice caching is enabled, it sometime throws incomplete data (or end of file) when the requested range is present across the slice boundary"
+nginx,GH,2026-01-19,2026-01-20,https://github.com/nginx/nginx/issues/1085,NGINX exits with exitcode 1 when OpenSSL has PKCS#11 module
+nginx,GH,2025-11-20,2025-12-12,https://github.com/nginx/nginx/issues/995,HTTP2 framing layer errors after upgrading from 1.22 to 1.28
+nginx,GH,2025-11-19,2025-12-12,https://github.com/nginx/nginx/issues/986,Possible NULL DEREF
+nginx,GH,2025-01-26,2025-12-12,https://github.com/nginx/nginx/issues/474,"When error_log is set to stderr, nginx still logs ""signal process started"" to default error.log file"
+nginx,GH,2024-11-12,2025-12-11,https://github.com/nginx/nginx/issues/316,Upstreams missing `chunked` header when client request body is not zero
+nginx,GH,2025-11-19,2025-11-26,https://github.com/nginx/nginx/issues/983,crash dump when both try_files and proxy_pass are configured
+nginx,GH,2025-11-15,2025-11-15,https://github.com/nginx/nginx/issues/979,Cannot use the stream module in/etc/nginx/conf.d/*.conf.
+nginx,GH,2025-10-16,2025-11-03,https://github.com/nginx/nginx/issues/930,"nginx randomly ""forgets"" to add proxy protocol header"
+nginx,GH,2025-06-24,2025-10-22,https://github.com/nginx/nginx/issues/754,CVE-2025-1974 how solve this ? :)
+nginx,GH,2025-10-09,2025-10-19,https://github.com/nginx/nginx/issues/924,nginx returns 5-byte sized responses with status code 200
+nginx,GH,2025-09-15,2025-09-15,https://github.com/nginx/nginx/issues/895,Manish jatoliya
+nginx,GH,2025-09-15,2025-09-15,https://github.com/nginx/nginx/issues/894,MANISH
+nginx,GH,2025-08-03,2025-08-30,https://github.com/nginx/nginx/issues/819,CTRL+C to exit does not work on Windows
+nginx,GH,2025-08-21,2025-08-29,https://github.com/nginx/nginx/issues/858,HTTP2 error: COMPRESSION_ERROR
+nginx,GH,2025-08-05,2025-08-05,https://github.com/nginx/nginx/issues/826,Compile error on Debian 13 (trixie): `./configure: no supported file AIO was found`
+nginx,GH,2025-08-05,2025-08-05,https://github.com/nginx/nginx/issues/825,Compile error on Debian 13 (`trixie`): `./configure: error: the invalid value in --with-ld-opt`
+nginx,GH,2025-08-03,2025-08-05,https://github.com/nginx/nginx/issues/818,Alpine Signing key returns HTTP/404 - Not Found
+nginx,GH,2025-07-13,2025-07-14,https://github.com/nginx/nginx/issues/785,"Critical Bug: Regex `location ~ ^/[^/]+$` incorrectly matches all paths, including root `/`"
+nginx,GH,2024-11-20,2025-07-13,https://github.com/nginx/nginx/issues/342,NGINX Cache Stuck in Updating: File Not Updating
+nginx,GH,2025-05-27,2025-06-22,https://github.com/nginx/nginx/issues/711,OpenSSL 3.5 QUIC support doesn't seem to be working with SNI
+nginx,GH,2025-06-16,2025-06-24,https://github.com/nginx/nginx/issues/742,Memory leak on shutdown due to missing free for init_cycle.pool
+nginx,GH,2024-12-12,2025-05-28,https://github.com/nginx/nginx/issues/384,Unable to upload files to nginx server
+nginx,GH,2025-05-12,2025-05-16,https://github.com/nginx/nginx/issues/693,"ngx reload coredump, because SIGCHLD handle ngx_process_get_status may occur at any location."
+nginx,GH,2025-04-30,2025-04-30,https://github.com/nginx/nginx/issues/667,PKG_CONFIG_PATH
+nginx,GH,2025-04-12,2025-04-25,https://github.com/nginx/nginx/issues/620,OpenSSL 3.5.0: undeclared function 'SSL_SESSION_get_time'
+nginx,GH,2025-01-13,2025-04-18,https://github.com/nginx/nginx/issues/446,`NGX_ALIGNMENT` on Windows x64 seems insufficient
+nginx,GH,2025-02-18,2025-04-09,https://github.com/nginx/nginx/issues/529,ngx_http_charset_map: segmentatino fault (read out-of-bounds)
+nginx,GH,2024-09-28,2025-04-01,https://github.com/nginx/nginx/issues/226,SEGFAULT with HTTPS requests on 6.11 linux kernel
+nginx,GH,2025-03-15,2025-03-15,https://github.com/nginx/nginx/issues/577,realip module bug?
+nginx,GH,2025-03-10,2025-03-11,https://github.com/nginx/nginx/issues/572,ngx_stream_geoip_module.so: undefined symbol: ngx_stream_add_variable)
+redis,GH,2026-02-04,2026-05-03,https://github.com/redis/redis/issues/14767,[BUG] Wrong ZSET items value in Keysizes info
+redis,GH,2026-04-06,2026-04-23,https://github.com/redis/redis/issues/15007,[BUG]Potential NPD in listDup due to unchecked listGetIterator return value
+redis,GH,2026-04-08,2026-04-08,https://github.com/redis/redis/issues/15017,[BUG] MemorySanitizer use-of-uninitialized-value
+redis,GH,2026-04-12,2026-04-12,https://github.com/redis/redis/issues/15027,[BUG]Division by zero in zmalloc_get_fragmentation_ratio (Redis 4.0.0)
+redis,GH,2026-04-03,2026-04-03,https://github.com/redis/redis/issues/14977,[BUG] potential file descriptor leak in clusterLoadConfig() on fstat failure in src/cluster_legacy.c
+redis,GH,2026-03-23,2026-03-24,https://github.com/redis/redis/issues/14908,[BUG] XADD IDMP after XDEL doesn't create new entry for same IID
+redis,GH,2026-03-02,2026-03-24,https://github.com/redis/redis/issues/14838,[BUG] Crash in prefetchCommands()
+redis,GH,2026-03-16,2026-03-19,https://github.com/redis/redis/issues/14895,[BUG] `stream_idmp_keys` dictionary not managed in database lifecycle functions (crash + tracking loss)
+redis,GH,2026-03-11,2026-03-19,https://github.com/redis/redis/issues/14879,[BUG] Issues with HFE commands syntax
+redis,GH,2026-03-03,2026-03-19,https://github.com/redis/redis/issues/14843,[BUG] Server crash caused by OOB read in `getKeysUsingKeySpecs`
+redis,GH,2026-03-16,2026-03-17,https://github.com/redis/redis/issues/14894,[BUG] Docker image fails redis/redis-stack:latest on MacOs
+redis,GH,2025-07-11,2026-03-06,https://github.com/redis/redis/issues/14188,[BUG] Possible memleak in tracking.c
+redis,GH,2026-01-09,2026-02-14,https://github.com/redis/redis/issues/14677,[BUG] UAF in `RM_UnblockClient()` (disconnect + background thread unblock)
+redis,GH,2026-02-05,2026-02-06,https://github.com/redis/redis/issues/14769,"[BUG] 8.6 change in behaviour of ""xtrim acked"" when no consumer groups"
+redis,GH,2026-02-03,2026-02-04,https://github.com/redis/redis/issues/14762,[BUG] Memory Leakage Issue in the Redis Sentinel 
+redis,GH,2023-02-06,2023-03-08,https://github.com/redis/redis/issues/11784,"[BUG] SUSCRIBE in RESP3 gets no proper reply, only push"
+redis,GH,2026-01-21,2026-01-22,https://github.com/redis/redis/issues/14724,[BUG] RediSearch Index Missing and Duplicated Results After Cluster Reshard
+redis,GH,2026-01-04,2026-01-08,https://github.com/redis/redis/issues/14657,[BUG] COMMAND GETKEYS MSETEX return wrong result
+redis,GH,2026-01-03,2026-01-05,https://github.com/redis/redis/issues/14656,[BUG] XTRIM/XADD MAXLEN ~ (approximate) ACKED does note delete anything from stream
+redis,GH,2025-12-30,2026-01-04,https://github.com/redis/redis/issues/14653,[BUG] Constructors with nils can overflow in deps/lua
+redis,GH,2025-12-29,2025-12-31,https://github.com/redis/redis/issues/14649,[BUG] nil pointer dereference when executing Pipeline commands with go-redis v9.14.0 (works fine in v8)
+redis,GH,2025-12-19,2025-12-20,https://github.com/redis/redis/issues/14632,[BUG]8.4.0 docker image / Redis Helm Chart 24.0.4 error for opt/bitnami/redis/lib/redis/modules/redisearch.so
+redis,GH,2025-12-06,2025-12-08,https://github.com/redis/redis/issues/14607,[BUG] FT.SEARCH performance decreasing overtime
+redis,GH,2025-11-28,2025-12-02,https://github.com/redis/redis/issues/14589,[BUG] rockylinux9 packages are NOT SIGNED!!! (version 8.4.0 only)
+redis,GH,2025-09-08,2025-11-06,https://github.com/redis/redis/issues/14339,[BUG] Assertion failed: rep && RedisModule_CallReplyType(rep) == REDISMODULE_REPLY_ARRAY && RedisModule_CallReplyLength(rep) == 2
+redis,GH,2025-11-05,2025-11-05,https://github.com/redis/redis/issues/14514,[BUG] config set rename-command keys aaa (error) ERR syntax error
+redis,GH,2025-11-03,2025-11-03,https://github.com/redis/redis/issues/14506,[BUG]ReJSON_trace
+redis,GH,2025-10-31,2025-11-03,https://github.com/redis/redis/issues/14496,[BUG] DIGEST/IFDEQ/IFDNE are unusually opinionated about leading zeros and case
+redis,GH,2025-10-30,2025-10-31,https://github.com/redis/redis/issues/14486,[BUG]EXCEPTION_ACCESS_VIOLATION in jemalloc's arena_stats_merge function in Redis 5.0.14.1 Windows version
+redis,GH,2025-10-27,2025-10-28,https://github.com/redis/redis/issues/14476,[BUG]1468
+redis,GH,2025-10-20,2025-10-20,https://github.com/redis/redis/issues/14441,[BUG] Test fails on Illumos
+redis,GH,2025-07-23,2025-10-12,https://github.com/redis/redis/issues/14214,[BUG] Issues with server.allow_access_expired
+redis,GH,2025-08-26,2025-09-28,https://github.com/redis/redis/issues/14304,[BUG] Test fails on Illumos
+redis,GH,2025-05-08,2025-09-11,https://github.com/redis/redis/issues/14026,[BUG] Vector Sets and Search commands are missing docs in redis-cli
+redis,GH,2025-09-08,2025-09-08,https://github.com/redis/redis/issues/14340,[BUG] ZADD GT does not return the updated elements
+redis,GH,2025-08-05,2025-09-01,https://github.com/redis/redis/issues/14257,[BUG] Negative lag when ENTRIESREAD specified externally
+redis,GH,2025-08-26,2025-08-28,https://github.com/redis/redis/issues/14307,[BUG] May be OOM in /src/rax.c
+redis,GH,2025-08-28,2025-08-28,https://github.com/redis/redis/issues/14314,[BUG] SCRIPT LOAD Command No Longer Replicates to Replicas in Redis 7.x
+redis,GH,2025-08-13,2025-08-13,https://github.com/redis/redis/issues/14272,[BUG] Debian repository is down / returning 403
+redis,GH,2024-10-21,2025-08-20,https://github.com/redis/redis/issues/13612,[BUG] High RSS Memory Usage Even with Active Defrag
+redis,GH,2025-07-18,2025-08-06,https://github.com/redis/redis/issues/14208,[BUG] module.c RM_GetCommandKeysWithFlags should free keysResult
+redis,GH,2025-07-14,2025-07-31,https://github.com/redis/redis/issues/14196,"[BUG] Frequent test TIMEOUTs in 7.2, 7.4 and 8.0"
+redis,GH,2025-07-23,2025-07-30,https://github.com/redis/redis/issues/14218,[BUG] HINCRBYFLOAT on HFE field removes field expiration on replica
+redis,GH,2025-06-19,2025-07-28,https://github.com/redis/redis/issues/14137,[BUG] cluster node config has been corrupted
+redis,GH,2025-07-10,2025-07-22,https://github.com/redis/redis/issues/14185,[BUG]dead lock while create cluster on windows
+redis,GH,2025-07-18,2025-07-18,https://github.com/redis/redis/issues/14207,[BUG] Abnormal Expiration Time Update after Data Synchronization with redis-shake
+redis,GH,2025-06-17,2025-07-15,https://github.com/redis/redis/issues/14132,[BUG] It's necessary to check  returned code when after lseek called ?
+redis,GH,2025-07-09,2025-07-11,https://github.com/redis/redis/issues/14180,[BUG] Possible memory leak in cliInitHelp at redis-cli.c
+redis,GH,2024-06-02,2024-06-04,https://github.com/redis/redis/issues/13314,"[BUG] Record, deleted from stream, stays in PEL"
+redis,GH,2025-06-23,2025-06-26,https://github.com/redis/redis/issues/14146,[BUG] Arrappend Path Parameter not Optional as Documented
+redis,GH,2025-06-23,2025-06-23,https://github.com/redis/redis/issues/14145,[BUG] CROSSSLOT errors when using Hash tags in PHP
+redis,GH,2025-04-16,2025-06-20,https://github.com/redis/redis/issues/13952,[BUG] failing sort of sorted-set changes the zset?
+redis,GH,2025-06-12,2025-06-16,https://github.com/redis/redis/issues/14123,[BUG] FT.CREATE command does not work and hangs in a cluster (Redis 8)
+redis,GH,2024-05-10,2025-06-05,https://github.com/redis/redis/issues/13256,[BUG] There is a memory leak defect at line 5981 of the file redis-cli.c in /redis/src/.
+redis,GH,2025-06-03,2025-06-03,https://github.com/redis/redis/issues/14099,[BUG] 8.0.1 -> 8.0.2 can't create unixsocket
+redis,GH,2025-05-31,2025-06-01,https://github.com/redis/redis/issues/14094,[BUG] Online Redis Repo Blocking Connections
+redis,GH,2025-03-17,2025-05-30,https://github.com/redis/redis/issues/13866,[BUG] redis/sentinel can probably run into tilt mode because long time waiting for dns reply
+redis,GH,2025-05-26,2025-05-27,https://github.com/redis/redis/issues/14079,[BUG] No aggregate for big number
+redis,GH,2025-05-15,2025-05-20,https://github.com/redis/redis/issues/14047,"[BUG] in redis cluster, if an instance restart, it cannot use psync, but always full sync from master."
+redis,GH,2025-05-12,2025-05-19,https://github.com/redis/redis/issues/14030,[BUG] 7.2.4 crashed enexpedly on AlmaLinux
+mbedtls,GH,2026-04-01,2026-04-20,https://github.com/Mbed-TLS/mbedtls/issues/10668,4.1.0 breaks curl tests with TLSv1.2
+mbedtls,GH,2021-03-30,2026-03-26,https://github.com/Mbed-TLS/mbedtls/issues/4267,PKCS12 KDF + MD2 incorrect result
+mbedtls,GH,2023-05-04,2026-03-10,https://github.com/Mbed-TLS/mbedtls/issues/7549,DTLS client hello is not understood if it's fragmented
+mbedtls,GH,2023-12-22,2024-04-08,https://github.com/Mbed-TLS/mbedtls/issues/8654,programs/ssl/ssl_server2 bug
+mbedtls,GH,2025-12-23,2026-01-19,https://github.com/Mbed-TLS/mbedtls/issues/10547,Instructions for submodule initialization are missing --recurse-submodules
+mbedtls,GH,2018-08-17,2026-01-12,https://github.com/Mbed-TLS/mbedtls/issues/1962,mbedtls_ecdh_context fields are not initialized with the proper xxx_init function
+mbedtls,GH,2025-10-28,2025-12-09,https://github.com/Mbed-TLS/mbedtls/issues/10476,Performance Regression in RSA Test Suite (v3.6.4 → v3.6.5)
+mbedtls,GH,2023-09-20,2025-12-04,https://github.com/Mbed-TLS/mbedtls/issues/8229,Intermittent failures of parallel builds in programs and tests
+mbedtls,GH,2025-11-12,2025-11-18,https://github.com/Mbed-TLS/mbedtls/issues/10502,MbedTLS build fails on the Windows host
+mbedtls,GH,2018-12-18,2025-11-10,https://github.com/Mbed-TLS/mbedtls/issues/2301,"Build fails when using CMake, threading, and NULL entropy"
+mbedtls,GH,2025-07-09,2025-10-30,https://github.com/Mbed-TLS/mbedtls/issues/10288,mbedtls 3.6.4 compile reports [-Warray-bounds=] warning
+mbedtls,GH,2025-10-16,2025-10-17,https://github.com/Mbed-TLS/mbedtls/issues/10458,"Cannot find ""TF-PSA-Crypto migration guide"""
+mbedtls,GH,2023-08-17,2025-10-01,https://github.com/Mbed-TLS/mbedtls/issues/8083,tests/data_files/Makefile in 2.28 relies on 3.x tooling
+mbedtls,GH,2025-03-02,2025-06-25,https://github.com/Mbed-TLS/mbedtls/issues/10022,CMake install picks up the build_info.h from TF-PSA-Crypto
+mbedtls,GH,2025-07-31,2025-09-23,https://github.com/Mbed-TLS/mbedtls/issues/10335,library/Makefile rebuilds driver wrapper when GEN_FILES is off
+mbedtls,GH,2025-07-30,2025-07-31,https://github.com/Mbed-TLS/mbedtls/issues/10332,"mbedTLS 3.6.4, required pre-generated `psa_crypto_driver_wrappers.h` and `psa_crypto_driver_wrappers_no_static.c` are missing."
+mbedtls,GH,2024-12-19,2025-08-06,https://github.com/Mbed-TLS/mbedtls/issues/9862,Header files should have different names
+mbedtls,GH,2025-07-07,2025-07-25,https://github.com/Mbed-TLS/mbedtls/issues/10278,Build error in `pbe` test functions when legacy macros turned off
+mbedtls,GH,2021-09-09,2025-07-22,https://github.com/Mbed-TLS/mbedtls/issues/4928,PKCS#12 PBE key derivation issue
+mbedtls,GH,2025-01-30,2025-07-01,https://github.com/Mbed-TLS/mbedtls/issues/9944,Warnings from GCC 15 -Wunterminated-string-initialization
+mbedtls,GH,2023-02-11,2025-06-25,https://github.com/Mbed-TLS/mbedtls/issues/7087,Unable to build simple c++ example with Visual Studio 15 2017
+mbedtls,GH,2023-05-25,2025-06-21,https://github.com/Mbed-TLS/mbedtls/issues/7654,Failed builds with non-required PSA code
+mbedtls,GH,2025-04-08,2025-05-28,https://github.com/Mbed-TLS/mbedtls/issues/10121,.gitmodules misconfigured in v3.6.3
+mbedtls,GH,2025-02-12,2025-05-19,https://github.com/Mbed-TLS/mbedtls/issues/9975,PSA drivers: the setup entry point can receive an operation that isn't all zero
+mbedtls,GH,2024-12-01,2025-05-19,https://github.com/Mbed-TLS/mbedtls/issues/9814,`HMAC-SHA-256` test failures on upcoming `gcc-15` (after partial union initialization changes)
+mbedtls,GH,2018-10-11,2025-05-07,https://github.com/Mbed-TLS/mbedtls/issues/2088,Test suites fail under MS Visual Studio
+mbedtls,GH,2024-01-22,2025-05-07,https://github.com/Mbed-TLS/mbedtls/issues/8735,Internal compiler error in Visual Studio 2015
+mbedtls,GH,2018-07-06,2025-03-28,https://github.com/Mbed-TLS/mbedtls/issues/1840,TLS Handshake record layer fragmentation not working
+mbedtls,GH,2023-08-30,2025-03-18,https://github.com/Mbed-TLS/mbedtls/issues/8129,Support PSA symbols in query_compile_time_config in cmake builds
+mbedtls,GH,2025-02-17,2025-03-17,https://github.com/Mbed-TLS/mbedtls/issues/9991,Race conditions using threads and TLS 1.3
+mbedtls,GH,2025-02-28,2025-03-13,https://github.com/Mbed-TLS/mbedtls/issues/10017,Wrong MSVC version guard for C99 format size specifiers
+mbedtls,GH,2023-07-11,2025-01-20,https://github.com/Mbed-TLS/mbedtls/issues/7915,Incorrect dependencies for key pairs in test_suite_psa_crypto_not_supported.generated.data
+mbedtls,GH,2022-08-12,2022-08-15,https://github.com/Mbed-TLS/mbedtls/issues/6198,ssl_debug_helpers_generated.c not added to Visual Studio project in Mbed TLS 3.2.1
+mbedtls,GH,2021-07-13,2024-12-12,https://github.com/Mbed-TLS/mbedtls/issues/4773,Intermittent failure/timeout of the code-coverage job in nightly builds
+mbedtls,GH,2024-09-19,2024-11-21,https://github.com/Mbed-TLS/mbedtls/issues/9599,Wrong usage of mbedtls_gcm_crypt_and_tag() during TLS message decryption
+mbedtls,GH,2021-11-24,2021-11-24,https://github.com/Mbed-TLS/mbedtls/issues/5223,Parallel CMake out-of-tree build can fail on Ubuntu 16.04
+mbedtls,GH,2024-10-30,2024-11-04,https://github.com/Mbed-TLS/mbedtls/issues/9742,Intermittent failure of the slowest ssl-opt test case with MSan
+mbedtls,GH,2024-09-17,2024-10-24,https://github.com/Mbed-TLS/mbedtls/issues/9577,Review TLS12_PRF and TLS12_PSK_TO_MS generated test cases not executed
+mbedtls,GH,2024-10-21,2024-10-22,https://github.com/Mbed-TLS/mbedtls/issues/9710,mbedtls_net_connect connect failed
+mbedtls,GH,2024-08-07,2024-10-15,https://github.com/Mbed-TLS/mbedtls/issues/9454,We have two common.h files with duplicated content
+mbedtls,GH,2024-09-28,2024-10-02,https://github.com/Mbed-TLS/mbedtls/issues/9652,"Intermittent failure of ""Sample: dtls_server, openssl client, DTLS 1.2"""
+mbedtls,GH,2024-01-25,2024-10-02,https://github.com/Mbed-TLS/mbedtls/issues/8749,How to handle TLS 1.3 new session ticket errors
+mbedtls,GH,2024-04-29,2024-09-26,https://github.com/Mbed-TLS/mbedtls/issues/9072,ssl_client1 fails on TLS 1.3
+mbedtls,GH,2023-12-08,2024-09-26,https://github.com/Mbed-TLS/mbedtls/issues/8621,Ignored return value in TLS tests
+mbedtls,GH,2024-06-06,2024-09-18,https://github.com/Mbed-TLS/mbedtls/issues/9232,Performance regression in mbedtls_mpi_exp_mod() (v3.6.0)
+mbedtls,GH,2020-08-04,2024-09-05,https://github.com/Mbed-TLS/mbedtls/issues/3541,Fix and test secp224k1 in PSA code
+mbedtls,GH,2024-06-03,2024-09-02,https://github.com/Mbed-TLS/mbedtls/issues/9223,Breakage due to enabling TLS 1.3 by default in 3.6.0
+mbedtls,GH,2024-05-31,2024-09-02,https://github.com/Mbed-TLS/mbedtls/issues/9210,3.6.0 fails in curl CI where 3.5.2 works
+mbedtls,GH,2022-10-11,2024-08-29,https://github.com/Mbed-TLS/mbedtls/issues/6404,Mutex usage error when running TLS 1.3 tests without all dependencies satisfied
+mbedtls,GH,2023-07-24,2024-08-29,https://github.com/Mbed-TLS/mbedtls/issues/7979,TLS 1.3 connection is unstable in muti-thread env
+mbedtls,GH,2024-04-22,2024-08-29,https://github.com/Mbed-TLS/mbedtls/issues/9047,SSL debug reports translated PSA error codes
+mbedtls,GH,2022-11-18,2023-03-13,https://github.com/Mbed-TLS/mbedtls/issues/6625,mbedtls_ssl_read() documentation is ambiguous
+mbedtls,GH,2024-03-29,2024-08-27,https://github.com/Mbed-TLS/mbedtls/issues/8995,SSLlabs.com test fails
+mbedtls,GH,2024-06-24,2024-08-14,https://github.com/Mbed-TLS/mbedtls/issues/9311,"psa_util.c included in builds without PSA, which can break the build"
+mbedtls,GH,2024-05-27,2024-08-12,https://github.com/Mbed-TLS/mbedtls/issues/9188,Build fails with unset MBEDTLS_DHM_C but MBEDTLS_USE_PSA_CRYPTO set
+mbedtls,GH,2024-05-27,2024-08-12,https://github.com/Mbed-TLS/mbedtls/issues/9186,Build library failed for server mode only: missing-prototypes for mbedtls_ssl_conf_has_static_psk
+mbedtls,GH,2023-11-07,2024-08-08,https://github.com/Mbed-TLS/mbedtls/issues/8493,Redesign mbedtls_pk_verify_ext and mbedtls_pk_sign_ext to respect key policies
+mbedtls,GH,2021-12-13,2024-08-07,https://github.com/Mbed-TLS/mbedtls/issues/5323,mbedtls_cipher functions return 0 in invalid scenarios
+mbedtls,GH,2024-07-19,2024-07-22,https://github.com/Mbed-TLS/mbedtls/issues/9411,Sample programs should not depend on test code
+mbedtls,GH,2023-02-09,2024-07-19,https://github.com/Mbed-TLS/mbedtls/issues/7075,Document MBEDTLS_SSL_VERIFY_OPTIONAL not applicable with TLS 1.3 client
+sudo,GH,2026-03-29,2026-03-29,https://github.com/sudo-project/sudo/issues/527,`FLAG_ONEANDONLY` never set due to inner loop off-by-one
+sudo,GH,2026-03-20,2026-03-20,https://github.com/sudo-project/sudo/issues/525,Broken error message for files included by @includedir
+sudo,GH,2026-03-05,2026-03-05,https://github.com/sudo-project/sudo/issues/522,`CWD` error message is inaccurate
+sudo,GH,2026-01-03,2026-03-05,https://github.com/sudo-project/sudo/issues/511,"Update the ""With great power comes great responsibility"" lecture"
+sudo,GH,2026-03-02,2026-03-02,https://github.com/sudo-project/sudo/issues/521,sudoers: negative loglinelen is rejected
+sudo,GH,2023-08-16,2026-02-27,https://github.com/sudo-project/sudo/issues/297,Zombie process using sudo 1.8
+sudo,GH,2026-01-27,2026-02-06,https://github.com/sudo-project/sudo/issues/514,I think `sudo` could actually display why `sudo` is needed for security reasons.
+sudo,GH,2026-01-31,2026-01-31,https://github.com/sudo-project/sudo/issues/515,sudoedit (sudo -e) not writing to the orig file when the editor writes to it is a serious usablity issue
+sudo,GH,2025-08-28,2026-01-16,https://github.com/sudo-project/sudo/issues/466,background process's outputs show staircase effect when other command is running in the foreground with sudo
+sudo,GH,2026-01-04,2026-01-04,https://github.com/sudo-project/sudo/issues/512,money heading .
+sudo,GH,2025-09-19,2025-12-16,https://github.com/sudo-project/sudo/issues/474,Layout issue on high-DPI screens due to fixed width: 65em on <html> tag
+sudo,GH,2025-12-01,2025-12-01,https://github.com/sudo-project/sudo/issues/484,Pull request
+sudo,GH,2025-11-16,2025-11-16,https://github.com/sudo-project/sudo/issues/481,How to get execvp-ish comportment (like in doas)?
+sudo,GH,2025-09-05,2025-11-12,https://github.com/sudo-project/sudo/issues/469,Suggestion to include Microsoft Editor in the list of allowed Editors for visudo
+sudo,GH,2025-10-20,2025-10-20,https://github.com/sudo-project/sudo/issues/477,Missing -A and -n options
+sudo,GH,2025-08-28,2025-09-01,https://github.com/sudo-project/sudo/issues/467,Manpage of sudo_sendlog is installed allthough configure was run with --disable-log-client
+sudo,GH,2025-07-11,2025-07-26,https://github.com/sudo-project/sudo/issues/458,Spurious SIGHUPs on AIX
+sudo,GH,2025-07-20,2025-07-22,https://github.com/sudo-project/sudo/issues/460,Please release sudo RPM file for el10 supported x86-64-v2
+sudo,GH,2025-07-20,2025-07-20,https://github.com/sudo-project/sudo/issues/459,Plain text password printed in terminal under race condition
+sudo,GH,2025-07-02,2025-07-20,https://github.com/sudo-project/sudo/issues/453,Issue with `sudo env <command>` environment handling
+sudo,GH,2025-07-10,2025-07-10,https://github.com/sudo-project/sudo/issues/457,Website error: Link display text for latest news content has a typo
+sudo,GH,2025-07-08,2025-07-09,https://github.com/sudo-project/sudo/issues/455,Please release sudo for RHEL 10 / rocky linux 10
+sudo,GH,2025-07-05,2025-07-06,https://github.com/sudo-project/sudo/issues/454,sudo --validate does not work with NOPASSWD
+sudo,GH,2025-07-01,2025-07-01,https://github.com/sudo-project/sudo/issues/452,Release Page Needs Link Corrections (2 Broken URLs)
+sudo,GH,2025-06-30,2025-06-30,https://github.com/sudo-project/sudo/issues/451,Website error: incorrect dates (year should be 2025) listed for recent news posts
+sudo,GH,2020-06-13,2021-02-16,https://github.com/sudo-project/sudo/issues/56,Remove .sudo_as_admin_successful file from home folder. 
+sudo,GH,2025-05-27,2025-06-07,https://github.com/sudo-project/sudo/issues/447,how to get rid of pty?
+sudo,GH,2025-04-10,2025-06-07,https://github.com/sudo-project/sudo/issues/441,System has not been booted with systemd as init system (PID 1) error Running systemd using sudo
+sudo,GH,2025-05-13,2025-05-13,https://github.com/sudo-project/sudo/issues/444,sudo has a long pause on ctrl+c / wrong password entered
+sudo,GH,2025-04-15,2025-04-15,https://github.com/sudo-project/sudo/issues/442,`sudo@1.9.13p3` spawns two another `sudo`?
+sudo,GH,2025-03-31,2025-03-31,https://github.com/sudo-project/sudo/issues/439,Incorrect handling of the BACKSPACE key in getln() function.
+sudo,GH,2025-02-28,2025-03-08,https://github.com/sudo-project/sudo/issues/434,`sudo su` sticks around after terminal close
+sudo,GH,2024-11-16,2024-11-16,https://github.com/sudo-project/sudo/issues/421,"sudo 1.9.16-1: unable to find terminal name device 136,2"
+sudo,GH,2025-01-17,2025-02-13,https://github.com/sudo-project/sudo/issues/430,"SUDO_ASKPASS does not respect PAM conversations, and has no way to abort"
+sudo,GH,2024-12-14,2025-01-11,https://github.com/sudo-project/sudo/issues/426,"make files have minimal errors, ran as proot-distro login Debian"
+sudo,GH,2024-12-11,2024-12-12,https://github.com/sudo-project/sudo/issues/423,/etc/sudoers: Default env_file per username is not applied correctly
+sudo,GH,2024-12-10,2024-12-10,https://github.com/sudo-project/sudo/issues/422,Just wondering
+sudo,GH,2023-09-04,2024-12-03,https://github.com/sudo-project/sudo/issues/303,sudo apt autoremove runs forever
+sudo,GH,2024-09-22,2024-11-13,https://github.com/sudo-project/sudo/issues/410,Sudo Password and SSH connection
+sudo,GH,2024-09-11,2024-11-13,https://github.com/sudo-project/sudo/issues/408,"sudo 1.9.16.0: unable to find terminal name device 0, 0"
+sudo,GH,2024-11-16,2024-11-19,https://github.com/sudo-project/sudo/issues/420,Build failure with -std=gnu23 (GCC 15 default)
+sudo,GH,2020-03-14,2020-03-14,https://github.com/sudo-project/sudo/issues/42,in container: sudo: setrlimit(RLIMIT_CORE): Operation not permitted
+sudo,GH,2024-09-05,2024-11-13,https://github.com/sudo-project/sudo/issues/405,1.9.16: `sudo.log` vs. `auth.log` end logging
+sudo,GH,2024-08-18,2024-11-13,https://github.com/sudo-project/sudo/issues/401,sudo not handling /etc/environment properly?
+sudo,GH,2024-11-05,2024-11-05,https://github.com/sudo-project/sudo/issues/418,it says artbitrary in the sudoers file somewhere
+sudo,GH,2024-10-06,2024-10-06,https://github.com/sudo-project/sudo/issues/413,Site being scanned by SCANOSS
+sudo,GH,2023-11-08,2023-11-26,https://github.com/sudo-project/sudo/issues/327,1.9.15: `sudo.log` vs. `auth.log` start logging
+sudo,GH,2024-06-27,2024-07-04,https://github.com/sudo-project/sudo/issues/386,Incorrect sudo -V output
+sudo,GH,2024-07-19,2024-07-28,https://github.com/sudo-project/sudo/issues/387,./configure option to change secure_path in sudoers without enabling it internally
+sudo,GH,2024-06-06,2024-07-09,https://github.com/sudo-project/sudo/issues/380,EVP* function results in lib/util/digest_openssl.c are not checked
+sudo,GH,2024-06-14,2024-07-02,https://github.com/sudo-project/sudo/issues/383,show password in SSH session
+sudo,GH,2024-06-20,2024-06-26,https://github.com/sudo-project/sudo/issues/384,LDAP schema for IBM Directory Server
+sudo,GH,2024-06-23,2024-06-23,https://github.com/sudo-project/sudo/issues/385,Possible to use group with execute permission without setuid?
+sudo,GH,2024-06-07,2024-06-07,https://github.com/sudo-project/sudo/issues/381,cvtsudoers generates invalid JSON when aliases do not resolve
+sudo,GH,2023-03-26,2024-06-05,https://github.com/sudo-project/sudo/issues/257,`visudo ` : `-f` option  might cause `parse error` even if the file is saved successfully.
+sudo,GH,2024-05-20,2024-06-05,https://github.com/sudo-project/sudo/issues/377,Mention all three bug reporting methods on the man pages
+sudo,GH,2024-04-05,2024-05-20,https://github.com/sudo-project/sudo/issues/367,use_pty: after killing an SSH connection some application are still running
+sudo,GH,2024-05-16,2024-05-18,https://github.com/sudo-project/sudo/issues/376,"docs/schema.ActiveDirectory missing """" for #schemaNamingContext"
+sudo,GH,2024-05-02,2024-05-03,https://github.com/sudo-project/sudo/issues/374,check_example_io_plugin_fails_with_python_backtrace fails with Python 3.13 due to changed backtrace format
+sudo,GH,2024-04-30,2024-04-30,https://github.com/sudo-project/sudo/issues/373,cvtsudoers outputs invalid JSON (selinux)
+wireshark,Gitlab,2026-03-23,2026-03-29,https://gitlab.com/wireshark/wireshark/-/work_items/21115,Wireshark Profile Import RCE via Zip-Slip Vulnerability (Security Bug)
+wireshark,Gitlab,2026-03-14,2026-03-15,https://gitlab.com/wireshark/wireshark/-/work_items/21093,Lua not included unless CMake version >= 3.25
+wireshark,Gitlab,2026-03-11,2026-03-12,https://gitlab.com/wireshark/wireshark/-/work_items/21083,Stratoshark hangs at startup on macOS with Go-based Falco plugins after welcome page overhaul
+wireshark,Gitlab,2026-03-29,2026-03-30,https://gitlab.com/wireshark/wireshark/-/work_items/21125,Stack Buffer Overflow in zigbee decrypt_data with controlled write bytes
+wireshark,Gitlab,2026-03-25,2026-03-27,https://gitlab.com/wireshark/wireshark/-/work_items/21117,Fuzz job crash: fuzz-2026-03-25-13637733472.pcap
+wireshark,Gitlab,2026-03-20,2026-03-23,https://gitlab.com/wireshark/wireshark/-/work_items/21105,RDP ZGFX Heap Buffer Overflow
+wireshark,Gitlab,2026-03-19,2026-03-21,https://gitlab.com/wireshark/wireshark/-/work_items/21103,Heap Buffer Overflow in SBC codec
+wireshark,Gitlab,2026-03-13,2026-03-14,https://gitlab.com/wireshark/wireshark/-/work_items/21090,Heap buffer overflow in TLS ECH transcript reconstruction
+wireshark,Gitlab,2026-03-11,2026-03-11,https://gitlab.com/wireshark/wireshark/-/work_items/21077,ICMPv6 PvD exponential recursion denial of service
+wireshark,Gitlab,2026-03-08,2026-03-10,https://gitlab.com/wireshark/wireshark/-/work_items/21066,Monero dissector stack overflow via nested structs
+wireshark,Gitlab,2026-03-11,2026-03-22,https://gitlab.com/wireshark/wireshark/-/work_items/21078,Assertion Failure in ws_buffer_remove_start via Malformed Packet Manipulation
+wireshark,Gitlab,2026-03-03,2026-03-03,https://gitlab.com/wireshark/wireshark/-/work_items/21058,Wireshark 4.6.4 crashes
+wireshark,Gitlab,2026-03-10,2026-04-28,https://gitlab.com/wireshark/wireshark/-/work_items/21075,Crash using Lua TreeItem:children()
+wireshark,Gitlab,2026-02-06,2026-04-09,https://gitlab.com/wireshark/wireshark/-/work_items/21008,Crash in IEEE 802.11 - dissect_multi_link
+wireshark,Gitlab,2025-11-30,2026-04-15,https://gitlab.com/wireshark/wireshark/-/work_items/20882,cshargextcap fails to work with 4.6.1
+wireshark,Gitlab,2026-02-06,2026-02-07,https://gitlab.com/wireshark/wireshark/-/work_items/21007,Fuzz job crash: fuzz-2026-02-06-13020438000.pcap
+wireshark,Gitlab,2026-01-26,2026-03-27,https://gitlab.com/wireshark/wireshark/-/work_items/20973,Fuzz job crash: fuzz-2026-01-26-12860088811.pcap
+wireshark,Gitlab,2025-11-20,2026-03-18,https://gitlab.com/wireshark/wireshark/-/work_items/20869,Stratoshark 0.9.3 crashes on startup on macOS on Intel
+wireshark,Gitlab,2026-03-02,2026-03-04,https://gitlab.com/wireshark/wireshark/-/work_items/21052,Fuzz job crash: fuzz-2026-03-02-13320942013.pcap
+wireshark,Gitlab,2026-02-06,2026-02-07,https://gitlab.com/wireshark/wireshark/-/work_items/21009,Fuzz job crash: fuzz-2026-02-06-13021968622.pcap
+wireshark,Gitlab,2026-02-05,2026-02-05,https://gitlab.com/wireshark/wireshark/-/work_items/21000,Fuzz job crash: fuzz-2026-02-05-12996899075.pcap
+wireshark,Gitlab,2026-01-24,2026-01-26,https://gitlab.com/wireshark/wireshark/-/work_items/20972,USB-HID: Resource exhaustion in parse_report_descriptor() due to missing array size limit
+wireshark,Gitlab,2026-02-23,2026-02-24,https://gitlab.com/wireshark/wireshark/-/work_items/21030,Fuzz job crash: fuzz-2026-02-23-13226663196.pcap
+wireshark,Gitlab,2026-02-01,2026-02-04,https://gitlab.com/wireshark/wireshark/-/work_items/20976,TShark and editcap fails with segmentation fault when output format (-F) set to blf
+wireshark,Gitlab,2026-02-02,2026-02-04,https://gitlab.com/wireshark/wireshark/-/work_items/20977,Fuzz job crash: fuzz-2026-02-01-12944805400.pcap [Zigbee Direct Tunneling Zigbee NWK PDUs NULL hash table]
+wireshark,Gitlab,2026-01-20,2026-01-20,https://gitlab.com/wireshark/wireshark/-/work_items/20964,Fuzz job crash: fuzz-2026-01-20-12773772648.pcap
+wireshark,Gitlab,2026-01-21,2026-01-22,https://gitlab.com/wireshark/wireshark/-/work_items/20967,Fuzz job crash: fuzz-2026-01-21-12806091104.pcap
+wireshark,Gitlab,2026-02-04,2026-02-04,https://gitlab.com/wireshark/wireshark/-/work_items/20995,Fuzz job crash: fuzz-2026-02-04-12976960893.pcap
+wireshark,Gitlab,2025-10-17,2025-11-25,https://gitlab.com/wireshark/wireshark/-/work_items/20808,Fuzz job crash: randpkt-2025-10-17-11758661529.pcap
+wireshark,Gitlab,2025-01-03,2025-01-03,https://gitlab.com/wireshark/wireshark/-/work_items/20324,Fuzz job crash: fuzz-2025-01-03-7632.pcap
+wireshark,Gitlab,2024-11-30,2024-12-01,https://gitlab.com/wireshark/wireshark/-/work_items/20260,Fuzz job crash: randpkt-2024-11-30-7654.pcap
+wireshark,Gitlab,2024-11-17,2024-11-23,https://gitlab.com/wireshark/wireshark/-/work_items/20231,Fuzz job crash: fuzz-2024-11-17-7326.pcap
+wireshark,Gitlab,2025-08-06,2025-08-06,https://gitlab.com/wireshark/wireshark/-/work_items/20664,Fuzz job crash: fuzz-2025-08-06-10927786222.pcap
+wireshark,Gitlab,2025-08-19,2025-08-19,https://gitlab.com/wireshark/wireshark/-/work_items/20676,Fuzz job crash: randpkt-2025-08-19-11055161249.pcap
+wireshark,Gitlab,2025-09-08,2025-09-08,https://gitlab.com/wireshark/wireshark/-/work_items/20703,Fuzz job crash: fuzz-2025-09-08-11255980602.pcap
+wireshark,Gitlab,2025-09-06,2025-09-06,https://gitlab.com/wireshark/wireshark/-/work_items/20702,Fuzz job crash: fuzz-2025-09-06-11239111784.pcap
+wireshark,Gitlab,2025-09-09,2025-09-09,https://gitlab.com/wireshark/wireshark/-/work_items/20704,Fuzz job crash: fuzz-2025-09-09-11288320277.pcap
+wireshark,Gitlab,2025-12-11,2026-01-13,https://gitlab.com/wireshark/wireshark/-/work_items/20903,maxmind_db: crash when switching from a profile where it's disabled to one where it's enabled
+wireshark,Gitlab,2025-05-13,2025-12-08,https://gitlab.com/wireshark/wireshark/-/work_items/20532,Fuzz job crash: randpkt-2025-05-13-11763.pcap
+wireshark,Gitlab,2025-11-14,2025-11-16,https://gitlab.com/wireshark/wireshark/-/work_items/20860,HTTP/3 dissector freezes on a large number of headers
+wireshark,Gitlab,2025-11-29,2025-12-04,https://gitlab.com/wireshark/wireshark/-/work_items/20881,Plugins incompatibility between 4.6.0 & 4.6.1
+wireshark,Gitlab,2025-11-30,2025-12-01,https://gitlab.com/wireshark/wireshark/-/work_items/20884,Fuzz job crash: fuzz-2025-11-30-12267984256.pcap
+wireshark,Gitlab,2025-11-30,2025-12-01,https://gitlab.com/wireshark/wireshark/-/work_items/20883,Fuzz job crash: fuzz-2025-11-30-12266121180.pcap
+wireshark,Gitlab,2025-10-14,2025-10-15,https://gitlab.com/wireshark/wireshark/-/work_items/20794,TShark crash caused by Lua plugin
+wireshark,Gitlab,2025-10-09,2025-10-11,https://gitlab.com/wireshark/wireshark/-/work_items/20770,Fuzz job crash: fuzz-2025-10-09-11658662894.pcap
+wireshark,Gitlab,2025-10-24,2025-10-25,https://gitlab.com/wireshark/wireshark/-/work_items/20823,Fuzz job crash: fuzz-2025-10-24-11832086494.pcap
+wireshark,Gitlab,2025-10-10,2025-10-29,https://gitlab.com/wireshark/wireshark/-/work_items/20779,Writing to an LZ4-compressed output file might fail
+wireshark,Gitlab,2025-10-29,2025-11-01,https://gitlab.com/wireshark/wireshark/-/work_items/20827,OSS-Fuzz 456050174: Timeout in fuzzshark_ip
+wireshark,Gitlab,2025-10-08,2025-10-15,https://gitlab.com/wireshark/wireshark/-/work_items/20766,Fuzz job crash: fuzz-2025-10-08-11642110717.pcap
+wireshark,Gitlab,2025-09-22,2025-09-23,https://gitlab.com/wireshark/wireshark/-/work_items/20724,Fuzz job crash: fuzz-2025-09-22-11446760871.pcap
+wireshark,Gitlab,2025-10-08,2025-10-10,https://gitlab.com/wireshark/wireshark/-/work_items/20767,Lua exception handling crash
+wireshark,Gitlab,2025-10-04,2025-10-08,https://gitlab.com/wireshark/wireshark/-/work_items/20750,Fuzz job crash: fuzz-2025-10-04-11598942096.pcap
+wireshark,Gitlab,2025-08-06,2025-09-14,https://gitlab.com/wireshark/wireshark/-/work_items/20666,Fuzz job crash: fuzz-2025-08-06-10932469456.pcap
+wireshark,Gitlab,2025-07-26,2025-07-26,https://gitlab.com/wireshark/wireshark/-/work_items/20642,Fuzz job crash: fuzz-2025-07-26-10818768582.pcap
+wireshark,Gitlab,2025-08-04,2025-08-04,https://gitlab.com/wireshark/wireshark/-/work_items/20661,Fuzz job crash: fuzz-2025-08-04-10907384347.pcap
+wireshark,Gitlab,2025-03-16,2025-08-07,https://gitlab.com/wireshark/wireshark/-/work_items/20442,Wireshark crashes with segfault when opening save capture dialog (arm64)
+wireshark,Gitlab,2025-07-15,2025-08-04,https://gitlab.com/wireshark/wireshark/-/work_items/20631,Fuzz job crash: randpkt-2025-07-15-10690809661.pcap [ILNP TCP assert on port type]
+wireshark,Gitlab,2025-01-30,2025-01-30,https://gitlab.com/wireshark/wireshark/-/work_items/20366,Fuzz job crash: fuzz-2025-01-30-7677.pcap
+wireshark,Gitlab,2025-06-04,2025-06-04,https://gitlab.com/wireshark/wireshark/-/work_items/20565,Fuzz job crash: fuzz-2025-06-04-10088.pcap
+wireshark,Gitlab,2025-06-23,2025-06-23,https://gitlab.com/wireshark/wireshark/-/work_items/20587,Fuzz job crash: fuzz-2025-06-23-7661.pcap
+mariadb,Jira,2026-04-30,2026-04-30,https://jira.mariadb.org/browse/MCOL-6365,UPDATE decimal_col = float_col rounds last digit up by 1 ULP (regression test working_dml/misc/bug3350.sql fails)
+mariadb,Jira,2026-04-30,2026-04-30,https://jira.mariadb.org/browse/MCOL-6361,"mcs10_drop_db_table, mcs89_drop_table_restrict MTRs fail"
+mariadb,Jira,2026-04-29,2026-05-04,https://jira.mariadb.org/browse/CONPY-343,SELECT ? returns wrong type
+mariadb,Jira,2026-04-29,2026-04-29,https://jira.mariadb.org/browse/CONPY-341,executemany() fails on INSERT SELECT FROM against mariadb-server 
+mariadb,Jira,2026-04-29,2026-04-30,https://jira.mariadb.org/browse/MDEV-39487,mroonga: remove flags local variable from grn_io_open
+mariadb,Jira,2026-04-29,2026-04-30,https://jira.mariadb.org/browse/MDEV-39483,Hang on mariabackup SST
+mariadb,Jira,2026-04-29,2026-04-29,https://jira.mariadb.org/browse/MDEV-39481,ASAN error on malformed WKB polygon
+mariadb,Jira,2026-04-28,2026-04-29,https://jira.mariadb.org/browse/MDEV-39479,Mroonga hangs on invalid FULLTEXTMroonga index flag
+mariadb,Jira,2026-04-28,2026-04-29,https://jira.mariadb.org/browse/MDEV-39478,COM_STMT_EXECUTE incorrectly checks for parameter value length
+mariadb,Jira,2026-04-28,2026-04-30,https://jira.mariadb.org/browse/MDEV-39470,Inconsistent query result caused by SUBSTR zero-based index handling and BIT_LENGTH evaluation in MariaDB
+mariadb,Jira,2026-04-28,2026-04-30,https://jira.mariadb.org/browse/MCOL-6348,Columnstore basic MTRs mcs*_win_* fail
+mariadb,Jira,2026-04-28,2026-04-30,https://jira.mariadb.org/browse/MCOL-6347,"basic.mcs254_hex_function,mcs4463_function_CNX_HEX_NS,mcs4471_function_CNXasPP_HEX_NS MTRs fail with 23.02"
+mariadb,Jira,2026-04-28,2026-04-28,https://jira.mariadb.org/browse/MDEV-39466,Proxy Protocol V1 parser suffers from an off-by-one stack buffer overflow and unbounded sscanf
+mariadb,Jira,2026-04-27,2026-04-27,https://jira.mariadb.org/browse/MDEV-39457,Merge applicable changes from InnoDB 8.4.9
+mariadb,Jira,2026-04-27,2026-04-27,https://jira.mariadb.org/browse/MDEV-39453,make main.group_by MDEV-6129 UNION query deterministic
+mariadb,Jira,2026-04-24,2026-04-27,https://jira.mariadb.org/browse/MDEV-39442,rpl.rpl_extra_col_slave_rebinlog Fails on Buildbot
+mariadb,Jira,2026-04-24,2026-04-28,https://jira.mariadb.org/browse/MXS-6508,COM_RESET_CONNECTION doesn't clear out session command history
+mariadb,Jira,2026-04-24,2026-04-29,https://jira.mariadb.org/browse/MDEV-39429,Galera test failures on 12.3 CS
+mariadb,Jira,2026-04-23,2026-04-23,https://jira.mariadb.org/browse/MDEV-39424,Query with reversed executable comments is altered in audit/general log (version is stripped))
+mariadb,Jira,2026-04-23,2026-04-26,https://jira.mariadb.org/browse/MDEV-39423,Server crash : Assertion `table->file->stats.records > 0 || error' failed.
+mariadb,Jira,2026-04-23,2026-04-24,https://jira.mariadb.org/browse/MDEV-39416,Context Replay for MRG_MyISAM tables: Table is read-only error 
+mariadb,Jira,2026-04-22,2026-04-27,https://jira.mariadb.org/browse/MDEV-39413,wsrep unsafe handling of parameters
+mariadb,Jira,2026-04-22,2026-04-23,https://jira.mariadb.org/browse/MDEV-39411,InnoDB: Failing assertion: sym_node->table != NULL
+mariadb,Jira,2026-04-22,2026-04-27,https://jira.mariadb.org/browse/MDEV-39408,mbstream insufficient path validation
+mariadb,Jira,2026-04-22,2026-04-22,https://jira.mariadb.org/browse/CONJ-1312,Inconsistent Behavior with derived_merge Optimizer in MariaDB for Subquery with CONCAT and NOT IN
+mariadb,Jira,2026-04-22,2026-04-27,https://jira.mariadb.org/browse/MDEV-39404,Gtid_log_event crash
+mariadb,Jira,2026-04-22,2026-04-22,https://jira.mariadb.org/browse/MDEV-39402,"When run with replay-server , explain extended doesn't generate warnings"
+mariadb,Jira,2026-04-22,2026-04-22,https://jira.mariadb.org/browse/MDEV-39400,MariaDB Server Repositories for SLES isn't up-to-date
+mariadb,Jira,2026-04-21,2026-04-22,https://jira.mariadb.org/browse/CONC-819,mysql_real_escape_string incorrectly handles big5
+mariadb,Jira,2026-04-21,2026-04-28,https://jira.mariadb.org/browse/MXS-6461,causal_reads=universal uses only the first GTID domain from the GTID list
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39392,"Documentation says keep_files_on_create is deprecated, but there is no deprecation warning"
+mariadb,Jira,2026-04-20,2026-04-28,https://jira.mariadb.org/browse/MDEV-39390,LeakSanitizer errors in ha_videx::info_low
+mariadb,Jira,2026-04-20,2026-04-22,https://jira.mariadb.org/browse/MDEV-39389,Memory leaks in _db_set_init
+mariadb,Jira,2026-04-20,2026-04-21,https://jira.mariadb.org/browse/MDEV-39385,backport MDEV-38787 to 10.6
+mariadb,Jira,2026-04-20,2026-04-22,https://jira.mariadb.org/browse/MDEV-39382,"Trace replay produces ""Impossible WHERE noticed after reading const tables"""
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39381, MariaDB debug build (ASAN) heap-use-after-free in st_join_table::cleanup
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39379, MariaDB debug build assertion `cache != __null' failed in sub_select_cache
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39378,MariaDB debug build assertion `precision > 0' failed in decimal_bin_size
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39377,MariaDB debug build assertion `args[0] == args[2] || thd->stmt_arena->is_stmt_execute()' failed in Item_func_nullif::fix_length_and_dec
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39376,MariaDB debug build assertion `maybe_null() || !null_value' failed in Item_func_floor::time_op
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39375,MariaDB debug build assertion `maybe_null() || !null_value' failed in Item_func_ceiling::time_op
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39374,MariaDB debug build assertion `maybe_null() || !null_value' failed in Item_func_round::time_op
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39373,MariaDB debug build assertion failed in Item_func_hybrid_field_type::val_int
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39372,MariaDB debug build assertion `(m_ptr == __null) == item->null_value' failed in VDec::VDec
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39371,MariaDB debug build assertion `args[0]->decimals == 0' failed in Item_func_round::fix_arg_hex_hybrid
+mariadb,Jira,2026-04-20,2026-04-20,https://jira.mariadb.org/browse/MDEV-39370,MariaDB debug build assertion `decimals == 0' failed in Item_func_mod::fix_length_and_dec_int
+mariadb,Jira,2026-04-17,2026-04-18,https://jira.mariadb.org/browse/MDEV-39359,Inconsistent Tie Resolution Across Nested Window Functions
+mariadb,Jira,2026-04-17,2026-04-21,https://jira.mariadb.org/browse/MDEV-39358,MariaDB Rejects NULL Literal as Default Argument in LAG Window Function
+mariadb,Jira,2026-04-17,2026-04-20,https://jira.mariadb.org/browse/MDEV-39356,Server crashes when executing UPDATE ... FOR PORTION OF with a normal table
+mariadb,Jira,2026-04-17,2026-04-20,https://jira.mariadb.org/browse/MXS-6420,Using a shared storage with threading model thread_specific causes crash
+mariadb,Jira,2026-04-16,2026-04-22,https://jira.mariadb.org/browse/MDEV-39350,Float value -0 gets replicated as 0 and hashes dont match
+mariadb,Jira,2026-04-16,2026-04-29,https://jira.mariadb.org/browse/MDEV-39349,NO_INDEX hint using QB_NAME doesn't work inside VIEWs
+mariadb,Jira,2026-04-16,2026-04-28,https://jira.mariadb.org/browse/MCOL-6336,DATE_SUB/DATE_ADD with INTERVAL NULL crashes with BatchPrimitiveProcessor error instead of returning NULL
+mariadb,Jira,2026-04-16,2026-04-16,https://jira.mariadb.org/browse/MDEV-39348,main.group_by fails on buildbots
+mariadb,Jira,2026-04-16,2026-04-24,https://jira.mariadb.org/browse/MDEV-39347,Referred database create stmt not written to context 
+mariadb,Jira,2026-04-14,2026-04-16,https://jira.mariadb.org/browse/MDEV-39333,main.group_by fails with incorrectly ordered rows
+mariadb,Jira,2026-04-14,2026-05-01,https://jira.mariadb.org/browse/MDEV-39324,Incorrect MAX() result: 0.0 vs -0.0 with INDEX( FLOAT ZEROFILL column)
+mariadb,Jira,2026-04-13,2026-04-14,https://jira.mariadb.org/browse/MDEV-39319,"crash with ST_GeomFromGeoJSON(, NULL)"
+mariadb,Jira,2026-04-13,2026-04-27,https://jira.mariadb.org/browse/MXS-6392,Bulk results do not work as expected
+mariadb,Jira,2026-04-13,2026-04-14,https://jira.mariadb.org/browse/MDEV-39312,"[ERROR] [FATAL] InnoDB: Rec offset 2473, cur1 offset 9138, cur2 offset 7574"
+apachehttpd,Bugzilla,2005-07-07,2026-05-01,https://bz.apache.org/bugzilla/show_bug.cgi?id=35652,"Improve error message: ""pcfg_openfile: unable to check htaccess file, ensure it is readable"""
+apachehttpd,Bugzilla,2005-07-17,2012-02-26,https://bz.apache.org/bugzilla/show_bug.cgi?id=35768,Missing file logs at far too high of log level
+apachehttpd,Bugzilla,2008-02-09,2026-05-01,https://bz.apache.org/bugzilla/show_bug.cgi?id=44384,mod_ssl on MacOS X 10.5.1 does not work because of incorrect configure script
+apachehttpd,Bugzilla,2008-05-30,2026-05-01,https://bz.apache.org/bugzilla/show_bug.cgi?id=45103,"apachectl should do config test before reload/restart, according to documentation, but it doesn't"
+apachehttpd,Bugzilla,2013-02-18,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=54578,"Bad docs or unchecked code for ""LimitRequestFields""?"
+apachehttpd,Bugzilla,2016-05-17,2026-05-01,https://bz.apache.org/bugzilla/show_bug.cgi?id=59561,Stored Cross Site Scripting
+apachehttpd,Bugzilla,2018-06-21,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=62477,ProxyPassInterpolateEnv causes config syntax failures at startup
+apachehttpd,Bugzilla,2018-07-16,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=62543,Protocols directive incorrect or not documented properly
+apachehttpd,Bugzilla,2019-01-10,2026-05-01,https://bz.apache.org/bugzilla/show_bug.cgi?id=63074,Balancer manager doesn't show xml output unless unneeded query parameters are provided
+apachehttpd,Bugzilla,2019-11-13,2026-05-02,https://bz.apache.org/bugzilla/show_bug.cgi?id=63923,Some more spelling errors
+apachehttpd,Bugzilla,2020-03-09,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=64208,use specific .pdf icon
+apachehttpd,Bugzilla,2024-08-11,2026-05-02,https://bz.apache.org/bugzilla/show_bug.cgi?id=69257,mod_expires documentation doesn't mention wildcard matching of sub-type
+apachehttpd,Bugzilla,2025-05-05,2026-04-28,https://bz.apache.org/bugzilla/show_bug.cgi?id=69672,mod_remoteip rejecting valid IPv4-mapped IPv6 addresses
+apachehttpd,Bugzilla,2025-08-09,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=69773,mod_ssl: typo in ssl_hook_process_connection() skips handshake-error handling
+apachehttpd,Bugzilla,2026-03-20,2026-04-08,https://bz.apache.org/bugzilla/show_bug.cgi?id=69985,mod_mime_magic should not uncompress data
+apachehttpd,Bugzilla,2008-04-04,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=44758,LimitRequestBody undocumented behaviour with proxied requests
+apachehttpd,Bugzilla,2011-03-01,2026-03-16,https://bz.apache.org/bugzilla/show_bug.cgi?id=50848,Content Negotiation type map file precedence could be clarified
+apachehttpd,Bugzilla,2012-02-15,2026-03-16,https://bz.apache.org/bugzilla/show_bug.cgi?id=52670,please clarify the effect of SSLStrictSNIVHostCheck in server context
+apachehttpd,Bugzilla,2012-04-05,2026-04-02,https://bz.apache.org/bugzilla/show_bug.cgi?id=53037,clarify mod_ssl documentation on the UID/GID context under which PKI related files are loaded and whether they are reloaded periodically
+apachehttpd,Bugzilla,2012-08-07,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=53669,IndexOptions Incremental IndexOptions documentation is incorrect/incomplete
+apachehttpd,Bugzilla,2012-12-09,2026-04-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=54269,mod_proxy_html documentation misses several things
+apachehttpd,Bugzilla,2012-12-15,2026-04-28,https://bz.apache.org/bugzilla/show_bug.cgi?id=54309,clarification on the <Location> directive when used with proxy request
+apachehttpd,Bugzilla,2013-03-08,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=54653,Suggestion to add https example for forward proxy
+apachehttpd,Bugzilla,2013-04-08,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=54813,documnt the Require args used by authz_dbm including migration doc
+apachehttpd,Bugzilla,2013-05-15,2026-05-02,https://bz.apache.org/bugzilla/show_bug.cgi?id=54976,"ProxyPass parameter ""acquire"" and ""ttl"" ignored in prefork MPM"
+apachehttpd,Bugzilla,2013-08-11,2026-04-28,https://bz.apache.org/bugzilla/show_bug.cgi?id=55401,document that force-proxy-request-1.0 implies proxy-sendcl
+apachehttpd,Bugzilla,2014-03-12,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=56250,sbindir in config.layout for Apache has bin instead of sbin
+apachehttpd,Bugzilla,2015-03-30,2026-04-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=57777,Security concerns with documentation of AddHandler (and multiple file extensions)
+apachehttpd,Bugzilla,2015-04-15,2026-04-14,https://bz.apache.org/bugzilla/show_bug.cgi?id=57819,Need a conventions document
+apachehttpd,Bugzilla,2015-04-30,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=57878,"Using UTF-8 for all languages, and avoiding html-entities."
+apachehttpd,Bugzilla,2016-01-19,2026-05-02,https://bz.apache.org/bugzilla/show_bug.cgi?id=58892,"Remove 'advanced' rewrite doc, and organize by topic"
+apachehttpd,Bugzilla,2016-02-09,2026-03-17,https://bz.apache.org/bugzilla/show_bug.cgi?id=58984,mod_rewrite documentation for R flag should include note about supported status codes
+apachehttpd,Bugzilla,2016-06-02,2026-04-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=59658,CacheIgnoreNoLastMod doc and code don't agree
+apachehttpd,Bugzilla,2016-08-04,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=59944,Document how the value of REDIRECT_URL is determined
+apachehttpd,Bugzilla,2016-08-05,2026-04-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=59949,"Update DBD API doc, and move it into the docs tree"
+apachehttpd,Bugzilla,2016-09-28,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=60182,SSLStaplingFakeTryLater Deviates From Documented Behavior of Only Being Effective When SSLStaplingReturnResponderErrors is On
+apachehttpd,Bugzilla,2016-11-15,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=60377,RewriteRule documentation: assumes per-directory rules are defined in htaccess files
+apachehttpd,Bugzilla,2016-12-14,2026-04-30,https://bz.apache.org/bugzilla/show_bug.cgi?id=60479,Add some details about <Location> and ProxyPass
+apachehttpd,Bugzilla,2017-06-25,2026-04-30,https://bz.apache.org/bugzilla/show_bug.cgi?id=61218,Be sure contact information is always in the footer of each page
+apachehttpd,Bugzilla,2018-01-22,2026-05-02,https://bz.apache.org/bugzilla/show_bug.cgi?id=62031,document better ocsp stapling values
+apachehttpd,Bugzilla,2018-03-08,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=62167,2.4 docs should warn about ProxyPassMatch vs. Workers
+apachehttpd,Bugzilla,2018-03-16,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=62184,Documentation: UNIQUE_ID length change from 24 to 27 characters
+apachehttpd,Bugzilla,2018-03-22,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=62213,"""Header append"" description should mention that the Set-Cookie header is an exception to the standard."
+apachehttpd,Bugzilla,2018-03-28,2026-03-16,https://bz.apache.org/bugzilla/show_bug.cgi?id=62227,No way to comment on docs
+apachehttpd,Bugzilla,2018-04-13,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=62300,mod_remoteip docs don't mention CONN_REMOTE_ADDR
+apachehttpd,Bugzilla,2018-04-21,2026-03-19,https://bz.apache.org/bugzilla/show_bug.cgi?id=62322,PATH_INFO is listed as a supported variable but it is not otherwise documented
+apachehttpd,Bugzilla,2018-06-13,2026-04-02,https://bz.apache.org/bugzilla/show_bug.cgi?id=62450,Note change in SSI set will no longer HTML decode by default for users migrating to 2.4.x
+apachehttpd,Bugzilla,2018-08-30,2026-05-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=62663,"REQUEST_URI includes query string, contrary to documentation"
+apachehttpd,Bugzilla,2018-09-05,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=62678,SEE ALSO section absent from manpages
+apachehttpd,Bugzilla,2019-04-12,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=63342,SSLUserName directive documentation inaccurate
+apachehttpd,Bugzilla,2019-04-23,2026-04-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=63380,Stale Microsoft KB reference in ErrorDocument Documentation
+apachehttpd,Bugzilla,2019-08-05,2026-04-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=63638,htcacheclean inodes and storage usage is unclear
+apachehttpd,Bugzilla,2019-08-25,2026-03-16,https://bz.apache.org/bugzilla/show_bug.cgi?id=63693,Download page should not include binaries link
+apachehttpd,Bugzilla,2019-08-31,2026-03-16,https://bz.apache.org/bugzilla/show_bug.cgi?id=63716,mod_rewrite redirecting confusing wording
+apachehttpd,Bugzilla,2019-11-25,2026-05-02,https://bz.apache.org/bugzilla/show_bug.cgi?id=63961,Examples in Developing Modules guide don't compile with clang 4.x+
+apachehttpd,Bugzilla,2020-01-23,2026-04-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=64094,Document that SSLProtocol all includes TLSv1.3
+apachehttpd,Bugzilla,2020-04-04,2026-04-03,https://bz.apache.org/bugzilla/show_bug.cgi?id=64307,Mention the full list of what character ranges will be escaped unless [NE] is used
+apachehttpd,Bugzilla,2020-04-12,2026-04-28,https://bz.apache.org/bugzilla/show_bug.cgi?id=64342,"KeepAliveTimeout milliseconds on website, but seconds in conf file"
+apachehttpd,Bugzilla,2020-04-17,2026-04-29,https://bz.apache.org/bugzilla/show_bug.cgi?id=64361,CacheDisable cannot occur within Directory section
+apachehttpd,Bugzilla,2020-04-23,2026-03-18,https://bz.apache.org/bugzilla/show_bug.cgi?id=64372,mod_brotli example is a little bit evil (serving precompressed)
+apachehttpd,Bugzilla,2020-05-20,2026-05-02,https://bz.apache.org/bugzilla/show_bug.cgi?id=64458,Inconsistent advice in mod_authnz_ldap doc
