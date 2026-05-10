@@ -1,4 +1,16 @@
-# Research Project
+# The Impact of Software Maintenance on Security
+
+Abstract—Security is always measured through factors such as
+code churn, and other factors, but how can software maintenance
+impact security. This paper explores the relationship between
+Bug Closure time (Maintenance), and Defect Density (Security)
+to establish whether better maintained projects have a higher
+level of security. CVEs from all projects are captured to calculate
+Defect Density and Bugs are found from a handful of low level,
+high impact infrastructure projects to compare these variables
+and make a determination on whether they are correlated or not.
+
+[Paper Link](paper.pdf)
 
 This repository contains the code for the research project on Software Maintanence vs. Defect Density.
 
